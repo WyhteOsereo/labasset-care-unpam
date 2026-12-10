@@ -1,0 +1,6 @@
+{
+  "name": "LabAsset Care UNPAM",
+  "description": "Sistem Pemantauan Umur Pakai dan Jadwal Perawatan Aset Laboratorium Komputer Fakultas Ilmu Komputer Universitas Pamulang Kampus Viktor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
